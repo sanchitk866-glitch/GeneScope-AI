@@ -1,11 +1,14 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# API requirements
 fastapi>=0.111.0
-uvicorn>=0.30.0
 pydantic>=2.7.0
-streamlit>=1.35.0
 torch>=2.3.0
-pandas>=2.2.0
 numpy>=1.26.0
 pyyaml>=6.0
-pytest>=8.0.0
+
+# Optional depending on if you run these in the serverless function
+# Removed pandas, scikit-learn, and pytest to save space on Vercel
+# Removed streamlit from standard Vercel deploy as it requires WebSockets
+uvicorn>=0.30.0
 typer>=0.12.0
-scikit-learn>=1.4.0

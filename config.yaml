@@ -1,0 +1,25 @@
+app:
+  name: "GeneScope AI"
+  version: "1.0.0"
+
+model:
+  type: "cnn" # can be 'cnn' or 'lstm'
+  sequence_length: 100
+  num_classes: 4
+  categories:
+    - "Promoter"
+    - "Enhancer"
+    - "Exon"
+    - "Intron"
+  save_dir: "models"
+  model_name: "best_model.pt"
+
+training:
+  batch_size: 32
+  epochs: 10
+  learning_rate: 0.001
+  dummy_dataset_size: 1000
+
+api:
+  host: "0.0.0.0"
+  port: 8000
